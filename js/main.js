@@ -13,13 +13,34 @@ if (menuToggle && mainNav) {
   });
 }
 
-if (header) {
-  window.addEventListener('scroll', () => {
-    if (window.pageYOffset > 50) {
+const backToTop = document.getElementById('backToTop');
+
+const updateHeaderAndBackToTop = () => {
+  const offset = window.pageYOffset;
+
+  if (header) {
+    if (offset > 50) {
       header.classList.add('scrolled');
     } else {
       header.classList.remove('scrolled');
     }
+  }
+
+  if (backToTop) {
+    if (offset > 300) {
+      backToTop.classList.add('visible');
+    } else {
+      backToTop.classList.remove('visible');
+    }
+  }
+};
+
+window.addEventListener('scroll', updateHeaderAndBackToTop);
+updateHeaderAndBackToTop();
+
+if (backToTop) {
+  backToTop.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   });
 }
 
