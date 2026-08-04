@@ -34,7 +34,10 @@
       <a href="#faq">FAQ</a>
       <a href="#contato">Contato</a>
     </nav>
-    <a href="#contato" class="button button-primary">Agende uma consulta</a>
+    <a href="#contato" class="button button-primary header-cta">
+      <span class="header-cta-full">Agende uma consulta</span>
+      <span class="header-cta-short">Agendar</span>
+    </a>
   </header>
 
   <main>
@@ -482,7 +485,7 @@
   </button>
 
   <div class="float-stack-right">
-    <button type="button" class="float-btn float-chat is-hidden" id="chatToggle" aria-label="Abrir chat com Libertina" aria-expanded="true" title="Libertina">
+    <button type="button" class="float-btn float-chat" id="chatToggle" aria-label="Abrir chat com Libertina" aria-expanded="false" title="Libertina">
       <svg class="float-chat-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
         <path d="M4 5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-4 3v-3H6a2 2 0 0 1-2-2V5zm4 4h8v2H8V9zm0 4h5v2H8v-2z" fill="currentColor"/>
       </svg>
@@ -502,7 +505,7 @@
     </a>
   </div>
 
-  <div class="chatbot open" id="chatbot">
+  <div class="chatbot" id="chatbot" hidden>
     <div class="chatbot-header">
       <div class="chatbot-header-info">
         <span class="chatbot-avatar" aria-hidden="true">Li</span>

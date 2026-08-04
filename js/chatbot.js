@@ -81,6 +81,7 @@
   let started = false;
   let typing = false;
 
+  const isMobile = () => window.matchMedia('(max-width: 768px)').matches;
   const isOpen = () => chatbot.classList.contains('open');
 
   const setOpen = (open, { focus = true } = {}) => {
@@ -252,5 +253,6 @@
     }
   });
 
-  setOpen(true, { focus: false });
+  // Desktop: janela aberta. Mobile: só o botão para abrir a Libertina.
+  setOpen(!isMobile(), { focus: false });
 })();

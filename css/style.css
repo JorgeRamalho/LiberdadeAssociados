@@ -315,6 +315,14 @@ section {
   border-color: rgba(255, 255, 255, 0.25);
 }
 
+.header-cta {
+  flex-shrink: 0;
+}
+
+.header-cta-short {
+  display: none;
+}
+
 /* ========================================
    HERO
    ======================================== */
@@ -1299,10 +1307,27 @@ section {
 @media (max-width: 768px) {
   .site-header {
     padding: 16px var(--layout-gutter);
+    gap: 10px;
   }
 
   .site-header.scrolled {
     padding: 12px var(--layout-gutter);
+  }
+
+  .brand {
+    min-width: 0;
+    flex: 1;
+  }
+
+  .brand-slogan {
+    display: none;
+  }
+
+  .brand-name {
+    font-size: 1.05rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
   .main-nav {
@@ -1326,6 +1351,22 @@ section {
 
   .menu-toggle {
     display: flex;
+    order: 3;
+  }
+
+  .header-cta {
+    order: 2;
+    margin-left: auto;
+    padding: 10px 14px;
+    font-size: 0.8rem;
+  }
+
+  .header-cta-full {
+    display: none;
+  }
+
+  .header-cta-short {
+    display: inline;
   }
 
   .carousel {
@@ -1426,10 +1467,11 @@ section {
     justify-content: center;
   }
 
-  .site-header .button {
+  .site-header .button,
+  .site-header .header-cta {
     width: auto;
-    padding: 10px 16px;
-    font-size: 0.85rem;
+    padding: 9px 12px;
+    font-size: 0.78rem;
   }
 
   .hero-card-stats {
